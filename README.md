@@ -13,7 +13,7 @@ This project delivers an end-to-end Market Intelligence solution analyzing **279
 * **Documentation:** Markdown & Microsoft Word.
 
 ## 3. Repository & Folder Structure
-* `RANITHA_africa_dashboard.pbix` — Interactive 4-page Power BI Desktop report.
+* `RANITHA_africa_dashboard.pbix` — Interactive 4-page Power BI Desktop report https://drive.google.com/file/d/120ZcGDQ0IEtPDg84saPBmDsYmSN8kIg1/view?usp=sharing  
 * `sql_validation_queries.sql` — SQL scripts used for data inspection, anomaly detection, and KPI reconciliation.
 * `Documentation/`
   * `Data_Quality_Assessment.docx` — Record reconciliation, missing/invalid data handling, and validation evidence.
